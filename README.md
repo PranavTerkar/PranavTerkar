@@ -1,31 +1,25 @@
-<h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hey, Welcome</h1>
+# Hi, I'm Pranav
 
-I'm Pranav😉 I'm a developer who is passionate about exploring new Tech!
+I'm a software engineer in Pune, India. I build integrations and data pipelines, mostly with Node.js, TypeScript and Python.
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?vCenter=true&width=500&lines=Enthusiastic+Developer;Passionate+about+Tech)](https://git.io/typing-svg)
+At LinkToAny, I designed a data engine on Kafka and AWS SQS that processes more than 1M jobs a week. I also own a production connector, from customer calls to production support.
 
-### How to reach me: 
-<a href="mailto: pranavterkar@gmail.com">
-<img src="https://img.shields.io/badge/-Mail -7B83EB?&style=for-the-badge&logo=Microsoft-outlook&logoColor=white" ></a> <a href="https://www.linkedin.com/in/pranav-terkar-37818023a/"><img src="https://img.shields.io/badge/Pranav-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" ></a> 
+## Featured project: DevFlow
 
+DevFlow delivers webhooks reliably. It signs them, retries when the receiver is down, and records every attempt so you can replay events from a dashboard.
 
+- **One slow endpoint no longer blocks the others.** With 50,000 deliveries queued, a healthy endpoint used to receive 0 of 20 events in 9 seconds. It now receives all 20 in 0.4 seconds.
+- **Events survive a Kafka outage**, because they are saved to PostgreSQL first.
+- **Built with** Node.js, PostgreSQL, Kafka, Redis, Docker, React and TypeScript, using Claude Code.
 
-### Current Status Quo:
+Code: [backend](https://github.com/PranavTerkar/p_backend) and [dashboard](https://github.com/PranavTerkar/p_ui)
 
-- 💼 I’m pursuing <strong>B Tech</strong>
-- 🔭 I’m currently working on <strong> Web development</strong> and <strong>Machine learning</strong>.
-- 🌱 I’m currently learning <strong>DSA</strong>.
-- 🤔 My research interests are with <strong>Development</strong>
-- 🔍 I’m looking for career opportunities in the <strong>IT</strong> industry
-- 💬 Feel free to discuss with me about <strong> resources for Coding and placements</strong>
+## Tools I use
 
-  
+- **Backend:** Node.js, TypeScript, Python, Express.js, FastAPI
+- **Data and infrastructure:** Kafka, AWS SQS, PostgreSQL, MySQL, MongoDB, Docker
+- **Frontend:** React, Next.js
 
-<!-- ### Stats Overview : :cyclone:
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=VaishnaviVV&show_icons=true&theme=material-palenight&hide=html,Tcl" />
-<img align="center" src="https://github-profile-trophy.vercel.app/?username=VaishnaviVV&theme=dracula&no-bg=true&row=1"/>
- -->
-## A few significant Projects I've worked on:<br><br>
-<!-- 
-### Github Activity: 🔥 
-<img align="center" src="https://activity-graph.herokuapp.com/graph?username=VaishnaviVV&theme=dracula&color=B994E6&bg_color=2B2D3D" /> -->
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/pranav-terkar-37818023a/) or [pranavterkar@gmail.com](mailto:pranavterkar@gmail.com)
