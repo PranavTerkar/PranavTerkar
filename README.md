@@ -14,6 +14,10 @@ DevFlow delivers webhooks reliably. It signs them, retries when the receiver is 
 
 Code: [backend](https://github.com/PranavTerkar/p_backend) and [dashboard](https://github.com/PranavTerkar/p_ui)
 
+## Open source
+
+**AWS Powertools for Lambda (TypeScript):** I found and fixed a bug where one Kafka delete message made the parser reject a whole batch. See the [merged pull request](https://github.com/aws-powertools/powertools-lambda-typescript/pull/6312).
+
 ## Tools I use
 
 - **Backend:** Node.js, TypeScript, Python, Express.js, FastAPI
