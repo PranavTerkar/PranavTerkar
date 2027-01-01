@@ -18,6 +18,8 @@ Code: [backend](https://github.com/PranavTerkar/p_backend) and [dashboard](https
 
 **AWS Powertools for Lambda (TypeScript):** I found and fixed a bug where one Kafka delete message made the parser reject a whole batch. See the [merged pull request](https://github.com/aws-powertools/powertools-lambda-typescript/pull/6312).
 
+**Dreamshift (AI agents):** I found and fixed a time zone bug where the Slack sync missed evening mentions for people west of UTC. See the [merged pull request](https://github.com/dreamshiftdev/dreamshift/pull/9308).
+
 ## Tools I use
 
 - **Backend:** Node.js, TypeScript, Python, Express.js, FastAPI
